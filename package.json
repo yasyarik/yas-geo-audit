@@ -1,0 +1,45 @@
+{
+  "name": "yas-geo-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI & library to audit any URL for AI Search (GEO) readiness: 6 AI bots in robots.txt, llms.txt, JSON-LD Schema, meta tags & CI score gate.",
+  "type": "module",
+  "main": "./src/audit.mjs",
+  "exports": {
+    ".": "./src/audit.mjs"
+  },
+  "bin": {
+    "yas-geo-audit": "./bin/yas-geo-audit.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "geo",
+    "ai-seo",
+    "llms-txt",
+    "robots-txt",
+    "schema",
+    "json-ld",
+    "seo-audit",
+    "ai-visibility",
+    "chatgpt",
+    "perplexity",
+    "yas"
+  ],
+  "author": "YAS <hello@yas.ooo> (https://yas.ooo)",
+  "license": "MIT",
+  "homepage": "https://yas.ooo",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yasyarik/yas-geo-audit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yasyarik/yas-geo-audit/issues"
+  }
+}
