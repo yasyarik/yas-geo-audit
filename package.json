@@ -1,18 +1,20 @@
 {
   "name": "yas-geo-audit",
-  "version": "1.0.0",
-  "description": "Zero-dependency CLI & library to audit any URL for AI Search (GEO) readiness: 6 AI bots in robots.txt, llms.txt, JSON-LD Schema, meta tags & CI score gate.",
+  "version": "1.1.0",
+  "description": "Zero-dependency CLI, library & native MCP server (yas-geo-mcp) to audit any URL for AI Search (GEO) readiness: 6 AI bots in robots.txt, llms.txt, JSON-LD Schema, meta tags & CI score gate.",
   "type": "module",
   "main": "./src/audit.mjs",
   "exports": {
     ".": "./src/audit.mjs"
   },
   "bin": {
-    "yas-geo-audit": "./bin/yas-geo-audit.mjs"
+    "yas-geo-audit": "./bin/yas-geo-audit.mjs",
+    "yas-geo-mcp": "./bin/yas-geo-mcp.mjs"
   },
   "files": [
     "bin/",
     "src/",
+    "smithery.yaml",
     "README.md",
     "LICENSE"
   ],
@@ -30,6 +32,9 @@
     "ai-visibility",
     "chatgpt",
     "perplexity",
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
     "yas"
   ],
   "author": "YAS <hello@yas.ooo> (https://yas.ooo)",

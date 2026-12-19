@@ -1,0 +1,12 @@
+# Smithery configuration for yas-geo-mcp (Model Context Protocol stdio server)
+# https://smithery.ai/docs/config#smitheryyaml
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties: {}
+  commandFunction: |-
+    () => ({
+      command: "npx",
+      args: ["-y", "-p", "yas-geo-audit", "yas-geo-mcp"]
+    })
